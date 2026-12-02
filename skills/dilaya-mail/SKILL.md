@@ -76,6 +76,15 @@ exports.handler = async (event) => {
 
 Handler attachments take `{ path }` (a file in THIS app's storage, app-relative — e.g. `"reports/q4.pdf"`) **or** `{ content, name }` (base64, for files generated in the handler), plus optional `content_type` / `content_id`. Same limits: 10 files, 7 MB total.
 
+## Action-link e-mails — when a client must act
+
+A quote to accept, an order to confirm, a document to approve: never ask the client to reply by e-mail (the sender is `noreply@`), and do not wire an agent to read incoming mail (risky unsupervised, costly in crédits). Send an e-mail whose link opens a page of the app's site where the client acts in one click:
+
+1. When it sends, the handler gives the record an unguessable token (`require("node:crypto").randomBytes(16).toString("hex")`, kept in a `token` column) and mails the link: the site's address (`req.baseUrl`, or `list-app-hosts`) + `/d?t=<token>`, with `mail.send`. A console screen can only write data: its « Envoyer » marks the record `a_envoyer` and an app cron (topic `crons`) sends those.
+2. The app's site (`enable-frontend`, private by default) keeps that one page open: `enable-auth({ schema, public_paths: ["/d"] })`. The handler finds the record by `req.query.t` (unknown → 404) and shows it (a PDF: `storage.getDownloadUrl` of its file); its « Accepter » button POSTs back and one write records it: `UPDATE devis SET statut = 'accepte', accepte_le = :now WHERE token = :t AND statut = 'envoye'`.
+
+The team follows the statuses in its internal screens. Orders: a client space on the same site (signed in, `add-user`) instead of orders by e-mail or WhatsApp.
+
 ## Teardown
 
 `disable-mail({ schema: "myapp", confirm: true })` deletes the per-app Postmark mail server + SSM token and clears the config (the `_mail_log` history is kept). The shared sender domain is left in place (per-app auth may still use it).

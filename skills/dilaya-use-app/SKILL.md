@@ -66,7 +66,7 @@ get-upload-url({ path: "recipes/photos/tarte-tatin.jpg", content_type: "image/jp
 list-files({ path: "recipes/photos" })
 get-download-url({ path: "recipes/photos/tarte-tatin.jpg" })
 ```
-**Your environment blocks the transfer?** Both link tools also return `fallback_url`. Give it to the person: they open it in their own browser and upload (or download) the file themselves — the bytes go straight to storage. After an upload, check it really arrived with `get-upload-status({ path, transfer_id })` (`received` / `waiting` / `other_content`) — never rely on the person's word alone. After a download, they can attach the file to the conversation. Nothing guarantees their browser is not blocked too.
+The PUT / GET goes to `egress_host` (files.dilaya.eu in production): a hang or a network error means outbound traffic to it is blocked from where you run — relay the result's `network_note` to the person. **Your environment blocks the transfer?** Both link tools also return `fallback_url`. Give it to the person: they open it in their own browser and upload (or download) the file themselves — the bytes go straight to storage. After an upload, check it really arrived with `get-upload-status({ path, transfer_id })` (`received` / `waiting` / `other_content`) — never rely on the person's word alone. After a download, they can attach the file to the conversation. Nothing guarantees their browser is not blocked too.
 
 ## Tips
 - If no skill exists for a schema, use `describe-schema` to see the raw structure

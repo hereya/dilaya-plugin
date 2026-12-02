@@ -87,7 +87,9 @@ check-mcp-connection({ name: "pilote" })                          → status + t
 check-mcp-connection({ name: "pilote", include_schemas: true })   → + each tool's input schema
 ```
 
-Use the schemas when writing handler code — the tool names/args must match exactly.
+Use the schemas when writing handler code — the tool names/args must match exactly. `check-mcp-connection`
+also refreshes the credentials if needed; tools come sorted by name, `tool_names` narrows the list to exact
+names, and a page stops at the result size cap (`next_cursor` continues it).
 
 ## 3. Grant tools to the app (explicit allowlist)
 

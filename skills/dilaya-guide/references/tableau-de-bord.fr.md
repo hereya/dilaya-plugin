@@ -6,7 +6,7 @@ Au-delà d'un simple affichage dans la conversation, tu peux te faire un **vrai 
 
 - Suivre des **indicateurs** d'un coup d'œil (chiffre d'affaires, tâches, stock…).
 - Avoir un **écran de pilotage** que tu rouvres régulièrement.
-- **Gérer** depuis un seul endroit (par ex. voir toutes tes apps, agir dessus).
+- **Gérer** depuis un seul endroit (par ex. voir tous tes espaces de travail, agir dessus).
 
 ## Comment demander
 
@@ -18,4 +18,4 @@ Le tableau de bord vivant est un artefact **Claude Cowork** : c'est là qu'il se
 
 ## Astuce
 
-Si tu veux un tableau de bord pour **gérer toutes tes apps au même endroit** (les voir, les mettre en ligne, les ranger), demande la **console de gestion** — voir le tutoriel « Gérer toutes tes apps ».
+Si tu veux un tableau de bord pour **gérer tous tes espaces de travail au même endroit** (les voir, les mettre en ligne, les ranger), demande la **console de gestion** — voir le tutoriel « Gérer tous tes espaces de travail ».

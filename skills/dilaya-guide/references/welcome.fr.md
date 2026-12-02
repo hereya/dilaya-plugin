@@ -29,23 +29,23 @@ Tu peux aussi **décrire ton objectif** et je te proposerai la marche à suivre 
   _(demander : the `brancher` tutorial of the `dilaya-guide` skill)_
 - **Découvrir Dilaya** — C'est quoi Dilaya et ce que tu peux faire avec, en une page.  
   _(demander : the `decouvrir` tutorial of the `dilaya-guide` skill)_
-- **Créer ta première app** — Partir de zéro : décrire ton besoin et obtenir un logiciel qui marche.  
+- **Créer ton premier espace de travail** — Partir de zéro : décrire ton besoin et obtenir un logiciel qui marche.  
   _(demander : the `premiere-app` tutorial of the `dilaya-guide` skill)_
 - **Ajouter et retrouver tes données** — Remplir ton logiciel, chercher, filtrer, mettre à jour, importer en masse.  
   _(demander : the `donnees` tutorial of the `dilaya-guide` skill)_
 - **Voir tes données joliment** — Afficher tes infos en cartes, listes ou tableaux directement dans la conversation.  
   _(demander : the `visualiser` tutorial of the `dilaya-guide` skill)_
-- **Mettre ton app en ligne (site web)** — Un vrai site que de vraies personnes utilisent, avec connexion par e-mail.  
+- **Mettre ton espace de travail en ligne (site web)** — Un vrai site que de vraies personnes utilisent, avec connexion par e-mail.  
   _(demander : the `en-ligne` tutorial of the `dilaya-guide` skill)_
-- **Piloter ton app depuis Telegram** — Consulter et agir sur ton logiciel par messages, depuis ton téléphone.  
+- **Piloter ton espace de travail depuis Telegram** — Consulter et agir sur ton logiciel par messages, depuis ton téléphone.  
   _(demander : the `telegram` tutorial of the `dilaya-guide` skill)_
 - **Automatiser des tâches** — Un assistant qui travaille tout seul, à heure fixe ou quand il y a du nouveau.  
   _(demander : the `automatiser` tutorial of the `dilaya-guide` skill)_
 - **Un tableau de bord vivant** — Un panneau de visualisation riche, partageable, alimenté par tes données.  
   _(demander : the `tableau-de-bord` tutorial of the `dilaya-guide` skill)_
-- **Gérer toutes tes apps** — Voir tous tes logiciels au même endroit et agir sur chacun en sécurité.  
+- **Gérer tous tes espaces de travail** — Voir tous tes logiciels au même endroit et agir sur chacun en sécurité.  
   _(demander : the `gerer-apps` tutorial of the `dilaya-guide` skill)_
-- **Le catalogue d'apps** — Installer une app prête à l'emploi en quelques minutes, ou partager la tienne.  
+- **Le catalogue Dilaya** — Installer un espace de travail prêt à l'emploi en quelques minutes, ou partager le tien.  
   _(demander : the `catalogue` tutorial of the `dilaya-guide` skill)_
 - **Ton abonnement et ta carte** — Où poser ta carte, changer de carte, lire tes factures, et ce qui se passe à la fin de l'essai.  
   _(demander : the `abonnement` tutorial of the `dilaya-guide` skill)_

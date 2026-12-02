@@ -23,7 +23,9 @@ set-app-cron({ schema: "myapp", name: "rapport", cron: "0 8 * * ? *", tz: "Europ
 ```
 
 EventBridge 6-field syntax: `min hour day month weekday year` (use `?` for day-or-weekday you
-don't constrain). Upserts by name. `list-app-crons` / `remove-app-cron` round it out.
+don't constrain); `tz` is IANA, default UTC. Upserts by name. A one-shot from the tool: `at` (ISO UTC instant)
+instead of `cron` — fires once, then self-deletes. In the handler: `if (parseRequest(event).cron === "rapport") {…}`.
+`list-app-crons` / `remove-app-cron` round it out.
 
 ## One-shot (usually runtime-managed)
 

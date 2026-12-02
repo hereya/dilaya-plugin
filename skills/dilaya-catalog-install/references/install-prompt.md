@@ -3,8 +3,8 @@
 Ce message est adressé à l'agent qui exécute l'installation via le connecteur Dilaya
 (colle-le tel quel dans une conversation avec ton assistant, là où le connecteur Dilaya est disponible).
 
-**Application** : <title> — <summary>
-**Publiée par** : <author_org>
+**Espace de travail** : <title> — <summary>
+**Publié par** : <author_org>
 **Prérequis déclarés** :
 - <each line of `requires` from catalog-get — or « Aucun connecteur externe requis. »>
 
@@ -13,7 +13,7 @@ Ce message est adressé à l'agent qui exécute l'installation via le connecteur
 **Agent : règles NON NÉGOCIABLES de cette installation**
 
 1. **Pré-vol d'abord.** Avant de créer quoi que ce soit, présente à l'utilisateur en langage
-   simple : ce que l'app fait, ce qui va être créé, et chaque prérequis ci-dessus (avec, pour
+   simple : ce que l'espace de travail fait, ce qui va être créé, et chaque prérequis ci-dessus (avec, pour
    chaque connecteur manquant, ce qu'il faudra brancher). Obtiens son accord explicite.
 2. **Périmètre strict.** Cette installation ne touche QUE la nouvelle app créée. Interdiction
    de lire, modifier ou supprimer d'autres apps, leurs données ou leurs fichiers, et
@@ -35,7 +35,7 @@ Ce message est adressé à l'agent qui exécute l'installation via le connecteur
      Code) pour que la conversation et les agents cowork/code accèdent à ses outils.
      `add-mcp-connection` n'a RIEN à faire ici — guide l'utilisateur pas à pas avec l'URL
      déclarée.
-   - **« pour le backend de l'app »** : la lambda de l'app appelle ce serveur au runtime via la
+   - **« pour le backend de l'espace de travail »** : la lambda de l'app appelle ce serveur au runtime via la
      passerelle Dilaya — là tu utilises `add-mcp-connection({ name, url })` (→ URL de
      consentement à faire ouvrir par l'utilisateur) puis `grant-mcp-tools` avec les outils
      déclarés.
@@ -54,7 +54,7 @@ Ce message est adressé à l'agent qui exécute l'installation via le connecteur
    en ajustant le code du handler et les grants en conséquence). Toute adaptation reste dans
    le périmètre strict de la règle 2 (uniquement la nouvelle app).
 8. À la fin : vérifie (`describe-schema`, `test-backend` si frontend), fais un petit tour du
-   propriétaire, et indique comment utiliser l'app au quotidien.
+   propriétaire, et indique comment utiliser l'espace de travail au quotidien.
 
 ---
 
