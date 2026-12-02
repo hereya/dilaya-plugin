@@ -7,7 +7,7 @@ Dilaya lets you have **your own software, built around you, without a developer*
 - 📇 A **directory / catalogue** (contacts, products, recipes…)
 - 🗂️ **Software to run the work** (tasks, orders, appointments, expenses)
 - 🌐 A **website** real people use, with sign-in by email
-- 💬 A **Telegram bot** to drive your software from your phone
+- 💬 **Telegram alerts** from your software, on your phone
 - 🤖 **Automation** (a summary every morning, a watch…)
 - 📊 A **live dashboard** to see your figures
 
@@ -37,7 +37,7 @@ You can also **describe your goal** and I will map out the steps: the `dilaya-gu
   _(ask for : the `visualiser` tutorial of the `dilaya-guide` skill)_
 - **Put your workspace online (website)** — A real site real people use, with sign-in by email.  
   _(ask for : the `en-ligne` tutorial of the `dilaya-guide` skill)_
-- **Drive your workspace from Telegram** — Check on your software and act on it by message, from your phone.  
+- **Telegram alerts on your phone** — Your software tells you on Telegram when something happens.  
   _(ask for : the `telegram` tutorial of the `dilaya-guide` skill)_
 - **Automate tasks** — A helper that works on its own, at a fixed time or when something new happens.  
   _(ask for : the `automatiser` tutorial of the `dilaya-guide` skill)_

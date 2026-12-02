@@ -1,4 +1,4 @@
-# Piloter ton espace de travail depuis Telegram
+# Des alertes Telegram sur ton téléphone
 
 Tu peux brancher un **bot Telegram** sur ton logiciel : il te prévient sur ton téléphone.
 

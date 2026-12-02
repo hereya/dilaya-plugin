@@ -1,4 +1,4 @@
-# Drive your workspace from Telegram
+# Telegram alerts on your phone
 
 You can attach a **Telegram bot** to your software: it alerts you on your phone.
 
