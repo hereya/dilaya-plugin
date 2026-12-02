@@ -7,7 +7,7 @@ Tool names below are the Dilaya connector's tools; your client may show them wit
 
 # Internal interface (Dilaya console) — not a website
 
-**What it is.** The screens the person's TEAM uses every day, inside the Dilaya console (the app's « Interface » tab, computer or phone): a list with search, a form to add or edit, a dashboard of key figures. It is **not** a website: no address of its own, no visitor, no `enable-frontend`, no `deploy-backend`. Members sign in to the console; the interface only reads and writes the app's own data through operations you declare.
+**What it is.** The screens the person's TEAM uses every day, inside the Dilaya console (the app's « Interface » tab, computer or phone): a list with search, an add / edit form, key figures. **Not** a website: no address, no visitor, no `enable-frontend` / `deploy-backend`. It reads and writes the app's data only through the operations you declare.
 
 **When.** By default, when the person says « interface », « écran », « tableau de bord pour l'équipe », « dans la console », « interne », or wants their team to use the app without talking to an AI. A **website** (the frontend recipe: `enable-frontend`) is for « site », « page publique », « pour mes clients », « nom de domaine » — people outside the organization. Unclear: ask ONE question: « pour votre équipe, dans la console, ou un site public ? ». Every app should have an internal interface once its tables exist.
 
@@ -15,7 +15,7 @@ Tool names below are the Dilaya connector's tools; your client may show them wit
 
 **Always call `read-app-interface({ schema })` before `deploy-app-interface`** (every session); `which: "draft"` = the unpublished draft, `UI_NOT_FOUND` = none yet. **An interface exists → start from its files, change only what was asked; never redeploy one from scratch.** Read the tables first too (`get-skill` / `describe-schema`).
 
-Claude / ChatGPT: a 15-min `url` to a zip: `curl -o`, unzip, edit `interface/` locally, deploy its files + the ops of `interface.manifest.json`; never paste them in the chat. The console's agent: inline (a cut file: `path`). **With the sandbox tools**: always `sandbox_pull_interface` → edit in place (`sandbox_files`) → `sandbox_render_check` → `sandbox_deploy_interface`.
+Claude / ChatGPT (files go by link, never in the chat): the read is a 15-min `url` to a zip — `curl -o`, unzip, edit `interface/`; to publish, zip `interface/` + `interface.manifest.json` back (≤ 10 MB), `get-upload-url` + PUT, then `deploy-app-interface({ schema, archive: "<path>", summary })` — no `files`; ops from the zip unless `manifest` is passed. The console's agent: inline (a cut file: `path`). **With the sandbox tools**: always `sandbox_pull_interface` → edit in place (`sandbox_files`) → `sandbox_render_check` → `sandbox_deploy_interface`.
 
 ## Kit Dilaya — the base of every NEW interface
 
@@ -56,8 +56,8 @@ With the kit: `query` / `call` / `pref` above. Without it: the protocol is in `d
 
 - **Micro**: never `getUserMedia` (the frame refuses it): `await dictate({ lang: "fr" })` → `{ text }`, `micField({ label, name })` (field + 🎙), `record()` → `{ mime, base64 }`; the console records (≤ 120 s); cancel → `{ cancelled: true }`.
 - Built-ins: `me` → `{ email, role }`; `openLink` `{ url }` (https only, new tab); `setPref` `{ key, value }` / `getPref` `{ key }` to remember a choice (there is **no** localStorage or cookie); `download` `{ name, content, type? }` for a CSV / JSON / text file (not `<a download>`).
-- An error is `{ code, message }`: show `message` to the person. A query returns at most 1 000 rows; 120 calls and 20 writes per minute; at most 10 calls in flight.
-- **One page, never navigate** (views by show / hide or `#hash`): loading another page cuts the bridge.
+- An error is `{ code, message }`: show `message`. A query returns at most 1 000 rows; 120 calls and 20 writes per minute; at most 10 calls in flight.
+- **One page, never navigate** (show / hide or `#hash`): another page cuts the bridge.
 
 ## 4. Phone first — fit a 360 px screen
 
@@ -66,6 +66,6 @@ The kit does all of this. Without it: the viewport meta, `*{box-sizing:border-bo
 ## 5. Publication — draft, preview, « Publier pour l'équipe »
 
 - A version with **only queries** goes live at once (it can only read).
-- A version with a **write op** is a **draft**: the current version stays live. An owner, admin or Créateur opens the app's « Interface » tab in the console, sees « Ce que cette version peut modifier » (each write op and its SQL), checks « Aperçu », then « Publier pour l'équipe », confirmed with their « clé d'accès » (passkey). Tell the person exactly that, in one sentence — never claim it is published.
+- A version with a **write op** is a **draft**: the current version stays live. An owner, admin or Créateur opens the app's « Interface » tab in the console, sees « Ce que cette version peut modifier » (each write op and its SQL), checks « Aperçu », then « Publier pour l'équipe », confirmed with their « clé d'accès » (passkey). Say so in one sentence; never claim it is published.
 - One draft at a time: a new deploy replaces it. The 20 newest versions are kept: « Versions » → « Revenir à cette version » rolls back (same passkey).
-- Safety you can promise: the page can only run the declared operations; nothing else of the app is reachable; every write is shown to the person who publishes.
+- Safety you can promise: the page runs only the declared operations; every write is shown to whoever publishes.
