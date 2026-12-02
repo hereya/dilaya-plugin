@@ -49,6 +49,6 @@ Your AI recognises Dilaya and gets to work.
 
 **Another AI?** Any AI that can add an MCP server can connect to Dilaya through the same authorisation page. Ask us for the steps.
 
-**Several people in the same workspace?** Each person connects Dilaya in **their own** AI, with **their own** Dilaya account, once invited into the workspace.
+**Several people in the same organization?** Each person connects Dilaya in **their own** AI, with **their own** Dilaya account, once invited into the organization.
 
 **Disconnecting?** In Claude: "Customize" → "Plugins", then remove Dilaya. In ChatGPT: the Plugins page, then remove the Dilaya server. Your software and your information stay safe at Dilaya; you can reconnect whenever you like.

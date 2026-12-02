@@ -21,10 +21,10 @@ Check anytime with `get-telegram-status({ schema })` (shows bot username, allowl
 
 - Text: `send-telegram({ schema, to: "123456789", text: "Hello!" })` — `to` is a numeric chat id (or @channelusername).
 - Rich: give a `message` object:
-  - photo: `{ type: "photo", photo: "<public image URL or file_id>", caption: "…" }`
-  - document: `{ type: "document", document: "<public file URL or file_id>" }`
+  - a FILE — prefer a PRIVATE upload in THIS app's storage, nothing made public: `{ type: "document", s3Key: "reports/q4.pdf", filename?: "…", caption?: "…" }` (also `photo` | `audio` | `video` | `voice`)
+  - a URL only if the file is ALREADY public (`{ type: "photo", photo: "https://…", caption: "…" }`, `{ type: "document", document: "https://…" }`), or a `file_id` to re-send
   - location: `{ type: "location", latitude: 48.85, longitude: 2.35 }`
-  - buttons / markdown: a text message with extras, e.g. `{ type: "text", text: "Pick one", reply_markup: { inline_keyboard: [[{ text: "Yes", callback_data: "yes" }]] } }`
+  - buttons / markdown: a text message with extras (`parse_mode`, `reply_markup`), e.g. `{ type: "text", text: "Pick one", reply_markup: { inline_keyboard: [[{ text: "Yes", callback_data: "yes" }]] } }`
   - escape hatch: `{ type: "raw", method: "sendDice", params: {} }`
 - A bot can only message users who have **started it** (`/start`) or chats it belongs to — Telegram doesn't allow cold outreach.
 - Download an inbound file with `get-telegram-file({ schema, file_id })` (returns a download link).

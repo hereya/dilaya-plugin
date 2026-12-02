@@ -6,7 +6,7 @@ Beyond a simple display inside the conversation, you can have a **real dashboard
 
 - Following **indicators** at a glance (revenue, tasks, stock…).
 - Having a **control screen** you reopen regularly.
-- **Managing** from one place (seeing all your apps, acting on them).
+- **Managing** from one place (seeing all your workspaces, acting on them).
 
 ## How to ask
 
@@ -18,4 +18,4 @@ A live dashboard is a **Claude Cowork** artifact: that is where it is built and 
 
 ## Tip
 
-If you want a dashboard to **manage all your apps in one place** (see them, put them online, tidy them away), ask for the **management console** — see "Manage all your apps".
+If you want a dashboard to **manage all your workspaces in one place** (see them, put them online, tidy them away), ask for the **management console** — see "Manage all your workspaces".

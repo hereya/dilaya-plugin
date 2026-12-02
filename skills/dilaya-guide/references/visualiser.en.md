@@ -17,7 +17,7 @@ These displays are **reusable**: they are regenerated with fresh data when you a
 ## Two levels of display
 
 - **In the conversation** (this tutorial) — quick, for you, while you talk.
-- **On the web** — a real site other people open in their browser (see "Put your app online").
+- **On the web** — a real site other people open in their browser (see "Put your workspace online").
 
 ## Prompts to copy
 

@@ -1,4 +1,4 @@
-# Mettre ton app en ligne (site web)
+# Mettre ton espace de travail en ligne (site web)
 
 Ton logiciel peut passer de « dans la conversation » à un **vrai site web** que d'autres personnes utilisent depuis leur navigateur, sans passer par l'IA.
 
@@ -12,23 +12,23 @@ C'est une opération en plusieurs étapes que **ton assistant fait pour toi** �
 
 ## Comment demander
 
-> « Dilaya, mets mon app **en ligne**. Les personnes autorisées sont marie@exemple.fr et paul@exemple.fr. Tout doit demander une connexion. »
+> « Dilaya, mets mon espace de travail **en ligne**. Les personnes autorisées sont marie@exemple.fr et paul@exemple.fr. Tout doit demander une connexion. »
 
 Tout est mis en place : la connexion par e-mail, les accès, le site, et **l'adresse** à partager.
 
 ## Ta propre adresse (optionnel)
 
-Par défaut ton app a déjà une adresse qui marche. Tu peux aussi lui donner **la tienne**, du genre `commandes.monentreprise.fr`.
+Par défaut ton espace de travail a déjà une adresse qui marche. Tu peux aussi lui donner **la tienne**, du genre `commandes.monentreprise.fr`.
 
 ### Le plus simple : demande à Dilaya de l'acheter
 
-Tu n'as rien à configurer nulle part. Tu dis le nom que tu veux, Dilaya regarde s'il est libre, t'annonce le prix, l'achète et le branche sur ton app.
+Tu n'as rien à configurer nulle part. Tu dis le nom que tu veux, Dilaya regarde s'il est libre, t'annonce le prix, l'achète et le branche sur ton espace de travail.
 
 > « Dilaya, trouve-moi une adresse pour mon salon de coiffure. »
 
-> « Dilaya, achète **masalle-reservations.fr** et mets-le sur cette app. »
+> « Dilaya, achète **masalle-reservations.fr** et mets-le sur cet espace de travail. »
 
-Le renouvellement se fait tout seul chaque année, et tu peux l'arrêter quand tu veux depuis ton espace.
+Le renouvellement se fait tout seul chaque année, et tu peux l'arrêter quand tu veux depuis ton organisation Dilaya.
 
 ### Tu as déjà un domaine ailleurs ?
 
@@ -38,4 +38,4 @@ Le renouvellement se fait tout seul chaque année, et tu peux l'arrêter quand t
 
 > « Avec Dilaya, publie un site où mes clients consultent l'état de leur commande, connexion par e-mail. »
 
-> « Dans Dilaya, ajoute mon domaine **reservations.masalle.fr** à cette app. »
+> « Dans Dilaya, ajoute mon domaine **reservations.masalle.fr** à cet espace de travail. »

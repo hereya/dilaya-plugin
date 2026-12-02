@@ -1,6 +1,6 @@
-# Créer ta première app
+# Créer ton premier espace de travail
 
-Une « app » Dilaya, c'est ton logiciel : il **range tes informations en fiches** et te laisse les retrouver, les filtrer et les mettre à jour.
+Un « espace de travail » Dilaya, c'est ton logiciel : il **range tes informations en fiches** et te laisse les retrouver, les filtrer et les mettre à jour.
 
 ## La façon la plus simple
 

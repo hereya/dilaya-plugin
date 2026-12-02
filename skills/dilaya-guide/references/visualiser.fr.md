@@ -17,7 +17,7 @@ Ces affichages sont **réutilisables** : ils sont regénérés avec des données
 ## Deux niveaux d'affichage
 
 - **Dans la conversation** (ce tutoriel) — rapide, pour toi, pendant que tu discutes.
-- **Sur le web** — un vrai site que d'autres personnes ouvrent dans leur navigateur (voir le tutoriel « Mettre ton app en ligne »).
+- **Sur le web** — un vrai site que d'autres personnes ouvrent dans leur navigateur (voir le tutoriel « Mettre ton espace de travail en ligne »).
 
 ## Exemples de prompts à copier
 

@@ -9,7 +9,7 @@ add-user({ schema: "myapp", email: "marie@example.com" })    # allowlist who may
 enable-auth({ schema: "myapp", public_paths: ["/menu", "/api/hooks"] })   # keep some paths open on a private site
 ```
 
-`enable-auth` is the same provisioning on its own (to close a site that was created public, or to change its settings). Idempotent. On a first enable it closes the site (`enforce: true`); `public_paths` keeps prefixes open (`'/menu'` opens `/menu` and `/menu/…`; `'/'` the root page only; `/auth/*` and `/static/*` are always open) — **a public webhook or API endpoint on a private site must be declared there**, or the platform refuses it. `enforce: false` hands closing back to your handler (the older contract: check `req.auth.authenticated` and return a 302 to `/auth/login` yourself — apps that enabled login before this existed still work that way until re-run with `enforce: true`). Either way your handler reads the visitor:
+`enable-auth` is the same provisioning on its own (to close a site that was created public, or to change its settings). Idempotent; a re-run keeps what it does not pass. On a first enable it closes the site (`enforce: true`); `public_paths` keeps prefixes open (`'/menu'` opens `/menu` and `/menu/…`; `'/'` the root page only; `/auth/*` and `/static/*` are always open) — **a public webhook or API endpoint on a private site must be declared there**, or the platform refuses it. `enforce: false` hands closing back to your handler (the older contract: check `req.auth.authenticated` and return a 302 to `/auth/login` yourself — apps that enabled login before this existed still work that way until re-run with `enforce: true`). Either way your handler reads the visitor:
 
 ```js
 // on a platform-closed site every page request is authenticated already
@@ -27,7 +27,7 @@ The `/auth/login`, `/auth/verify` and `/auth/logout` routes are provided for you
 
 **Sessions.** A sign-in lasts: the session renews itself silently, so a visitor who comes back at least once a month is not asked for a code again (at most every 90 days). Page loads need nothing. In-page `fetch` calls are the one case to handle: in a tab left open past an hour, a call to `/api/...` can answer 401 `{"error":"login_required"}` — call `fetch("/auth/refresh", { method: "POST" })` once, then retry the request; if the refresh answers 401 too, send the visitor to `/auth/login`. Keep JSON endpoints under `/api/` (any other path gets a redirect to the login page, which a `fetch` cannot follow usefully, and a form POST's body is lost on it). `/auth/logout` ends the session for good.
 
-**Branding the login pages.** The login / code / passkey pages share one neutral look. Set the app's LANGUAGE and ONE accent color via `enable-auth` (idempotent — re-run it any time just for branding): without `lang` the pages follow the visitor's browser, so a French title can sit over English strings; `accent_color` is applied by the platform to every page — buttons, the secondary "resend code" button, focus rings, links — which hand-written CSS routinely missed on the code page:
+**Branding the login pages.** The login / code / passkey pages share one neutral look. Set the app's LANGUAGE and ONE accent color via `enable-auth` (re-run it any time just for branding): without `lang` the pages follow the visitor's browser, so a French title can sit over English strings; `accent_color` is applied by the platform to every page — buttons, the secondary "resend code" button, focus rings, links:
 
 ```
 enable-auth({
@@ -39,6 +39,6 @@ enable-auth({
 })
 ```
 
-`custom_css` is the escape hatch for what `accent_color` cannot do (fonts, the `.card`, `body` background): it is injected AFTER the shared stylesheet on ALL pages, so cover `button.secondary` (the code page's "resend") as well as `button`. Give an empty string `""` to reset any param to the default. Changes are live within ~a minute (no redeploy). Subtitles, field labels and error messages stay on the built-in FR/EN i18n.
+`custom_css` is the escape hatch for what `accent_color` cannot do (fonts, the `.card`, `body` background): it is injected AFTER the shared stylesheet on ALL pages, so cover `button.secondary` (the code page's "resend") as well as `button`, and must not contain `</style`. Give an empty string `""` to reset any param to the default. Changes are live within ~a minute (no redeploy). Subtitles, field labels and error messages stay on the built-in FR/EN i18n.
 
 > **Key user records by `auth.dilaya_user_id` (or `email`)**, never `cognito_sub` — `cognito_sub` is local to the app's Cognito pool and changes if the pool is migrated (e.g. to another region); `dilaya_user_id` is the stable Dilaya id that survives it (equal to `cognito_sub` until such a migration, so switching costs no data migration).

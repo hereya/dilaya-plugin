@@ -49,6 +49,6 @@ Ton IA reconnaît Dilaya et se met au travail.
 
 **Une autre IA ?** Toute IA capable d'ajouter un serveur MCP peut se brancher à Dilaya avec la même page d'autorisation. Demande-nous la marche à suivre.
 
-**Plusieurs personnes dans le même espace ?** Chacune branche Dilaya dans **son** IA, avec **son** compte Dilaya, une fois invitée dans l'espace.
+**Plusieurs personnes dans la même organisation ?** Chacune branche Dilaya dans **son** IA, avec **son** compte Dilaya, une fois invitée dans l'organisation.
 
 **Débrancher ?** Dans Claude : « Personnaliser » → « Plugins », puis retire Dilaya. Dans ChatGPT : la page Plugins, puis retire le serveur Dilaya. Ton logiciel et tes informations restent en sécurité chez Dilaya ; tu peux rebrancher quand tu veux.

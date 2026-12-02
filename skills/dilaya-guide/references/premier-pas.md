@@ -69,7 +69,7 @@ Si elle n'en a pas en tête, laisse une porte ouverte : « quand un truc t'agace
 
 ## 5. Ses deux tableaux de bord — à la fin, jamais avant
 
-Chaque organisation reçoit d'office deux tableaux de bord Cowork : **ses logiciels** (`gestion-apps`) et **le catalogue** d'apps prêtes à l'emploi (`catalogue`). Ils sont déjà déposés côté serveur ; ils prennent vie quand on exécute leur texte d'installation dans Cowork.
+Chaque organisation reçoit d'office deux tableaux de bord Cowork : **ses logiciels** (`gestion-apps`) et **le catalogue** d'espaces de travail prêts à l'emploi (`catalogue`). Ils sont déjà déposés côté serveur ; ils prennent vie quand on exécute leur texte d'installation dans Cowork.
 
 Une seule règle : **n'en parle qu'APRÈS que son premier logiciel existe**. Les proposer d'entrée transformerait une fabrication en visite guidée. Le moment venu, propose-le en une phrase (« je te mets en place ton tableau de bord, pour retrouver tes logiciels au même endroit ? ») et, si elle accepte, **fais-le dans la conversation** — ne lui remets pas un texte à coller :
 

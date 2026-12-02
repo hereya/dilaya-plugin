@@ -1,4 +1,4 @@
-# Put your app online (website)
+# Put your workspace online (website)
 
 Your software can go from "in the conversation" to a **real website** other people use from their browser, with no AI in the loop.
 
@@ -12,21 +12,21 @@ It takes several steps, which **your assistant does for you** — but a few deci
 
 ## How to ask
 
-> "Dilaya, put my app **online**. The people allowed are marie@example.com and paul@example.com. Everything must require a sign-in."
+> "Dilaya, put my workspace **online**. The people allowed are marie@example.com and paul@example.com. Everything must require a sign-in."
 
 It all gets set up: sign-in by email, the access list, the site, and **the address** to share.
 
 ## Your own address (optional)
 
-Your app already has a working address. You can also give it **your own**, something like `orders.mycompany.com`.
+Your workspace already has a working address. You can also give it **your own**, something like `orders.mycompany.com`.
 
 ### The simplest way: ask Dilaya to buy it
 
-Nothing to configure anywhere. You say the name you want, Dilaya checks whether it is free, tells you the price, buys it and attaches it to your app.
+Nothing to configure anywhere. You say the name you want, Dilaya checks whether it is free, tells you the price, buys it and attaches it to your workspace.
 
 > "Dilaya, find me an address for my hair salon."
 
-> "Dilaya, buy **myvenue-bookings.com** and put it on this app."
+> "Dilaya, buy **myvenue-bookings.com** and put it on this workspace."
 
 It renews itself every year, and you can stop that whenever you like from your space.
 
@@ -38,4 +38,4 @@ That works too: leave it where it is and add a few lines at your provider. You a
 
 > "With Dilaya, publish a site where my customers check the status of their order, sign-in by email."
 
-> "In Dilaya, add my domain **bookings.myvenue.com** to this app."
+> "In Dilaya, add my domain **bookings.myvenue.com** to this workspace."

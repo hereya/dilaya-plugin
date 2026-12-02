@@ -1,6 +1,6 @@
 # Your subscription, your card and your invoices
 
-Your Dilaya space starts with a **free trial, no card** — 14 days by default; the exact date is shown on your subscription page. Here is where to put your card when you want to carry on, and what happens if you do nothing.
+Your Dilaya organization starts with a **free trial, no card** — 14 days by default; the exact date is shown on your subscription page. Here is where to put your card when you want to carry on, and what happens if you do nothing.
 
 ## Where to put your card
 
@@ -8,7 +8,7 @@ Your Dilaya space starts with a **free trial, no card** — 14 days by default; 
 2. In the **"Subscription"** section, click **"Add a payment method"**.
 3. You land on a **Stripe** payment page: your bank details go straight to them, Dilaya never sees your card number.
 
-**Only the owner of the space sees that button.** If you were invited as a member, the person who owns the space takes care of it — the page tells you so.
+**Only the owner of the organization sees that button.** If you were invited as a member, the person who owns the organization takes care of it — the page tells you so.
 
 ## Changing your card, your invoices, cancelling
 
@@ -16,7 +16,7 @@ Once the card is saved, the same page opens **"Manage my billing"**, at Stripe: 
 
 ## If you do nothing
 
-You get an email reminder **7 days, 3 days and 1 day** before the trial ends, then on the day itself. After that day your space is **paused**: your software stops answering in the conversation.
+You get an email reminder **7 days, 3 days and 1 day** before the trial ends, then on the day itself. After that day your organization is **paused**: your software stops answering in the conversation.
 
 **Nothing is deleted.** Your software, your data, your files and your team stay exactly where they are, and everything comes back as it was as soon as a payment method is saved.
 
@@ -26,4 +26,4 @@ Does one more person need to connect Dilaya to their AI? Add their seat from tha
 
 ## In short
 
-> Everything happens at **https://dilaya.eu/my-organization**, with the email address that owns the space.
+> Everything happens at **https://dilaya.eu/my-organization**, with the email address that owns the organization.

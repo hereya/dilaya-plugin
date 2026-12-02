@@ -1,6 +1,6 @@
-# Create your first app
+# Create your first workspace
 
-A Dilaya "app" is your software: it **keeps your information on records** and lets you find, filter and update them.
+A Dilaya "workspace" is your software: it **keeps your information on records** and lets you find, filter and update them.
 
 ## The simplest way
 

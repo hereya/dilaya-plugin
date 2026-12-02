@@ -1,4 +1,4 @@
-# Piloter ton app depuis Telegram
+# Piloter ton espace de travail depuis Telegram
 
 Tu peux brancher un **bot Telegram** sur ton logiciel : tu lui écris, il te répond — pour consulter tes données ou déclencher des actions depuis ton téléphone.
 
@@ -20,6 +20,6 @@ Le bot ne parle **qu'aux personnes que tu autorises**. Tu es le propriétaire ; 
 
 ## Comment demander
 
-> « Dans Dilaya, branche un **bot Telegram** sur mon app pour que je reçoive une alerte à chaque nouvelle commande et que je puisse les valider par bouton. »
+> « Dans Dilaya, branche un **bot Telegram** sur mon espace de travail pour que je reçoive une alerte à chaque nouvelle commande et que je puisse les valider par bouton. »
 
 Tu es guidé pour créer le bot et coller le jeton en toute sécurité (jamais dans la conversation).

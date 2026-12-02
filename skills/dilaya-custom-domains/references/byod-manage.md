@@ -6,6 +6,7 @@ check-custom-domains({ schema? })                       # poll + promote; give s
 remove-custom-domain({ schema, domain, confirm: true }) # stop serving on the domain (vanity + path URL keep working)
 ```
 
+- `check-custom-domains` is idempotent — run it until everything is active. It reports every DNS record still missing (live DNS) and the certificate's failure reason; its report is sorted by domain and capped (`next_cursor` continues it).
 - The first `set-custom-domain` of an org triggers a background distribution deploy (~5-10 min) — the DNS records are available immediately; the domain simply starts serving when both the deploy and the DNS are in place.
 - Certificate renewal is automatic as long as the validation CNAME stays in place — tell the user to keep it.
 - `CUSTOM_DOMAINS_NOT_CONFIGURED` → the deployment doesn't have the app-content/BYOD feature enabled; ask the platform admin.
