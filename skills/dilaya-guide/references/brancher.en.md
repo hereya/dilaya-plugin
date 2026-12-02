@@ -14,17 +14,6 @@ Dilaya installs as a **plugin**: nothing to copy, nothing to configure.
 
 On a **phone**, the plugin is in the same place; if you cannot see it, install it once from a computer: it counts for all your devices.
 
-## In ChatGPT
-
-Dilaya is added as a **custom MCP server** (ChatGPT Plus at least recommended). Do it from the **browser** or the **desktop app**: the mobile app cannot add a custom MCP server.
-
-1. Open **chatgpt.com/plugins?view=personal&directoryTab=personal** (the Plugins page, **"Personal"** tab), click **"+"** then **"Add custom MCP server"**.
-2. Name: **Dilaya**.
-3. Connection: **Public endpoint** → paste `https://app.dilaya.eu/mcp`.
-4. Authentication is detected on its own: the dilaya.eu authorisation page opens (see below).
-5. Accept the warning (**"I understand and want to continue"**) then **"Create as a plugin"**.
-6. Open a **new conversation** and say: "Use Dilaya's guide tool".
-
 ## Allow access (the dilaya.eu page)
 
 - **Sign in** with the email address of your Dilaya account: you receive a **code by email**, no password to remember. No account yet? That code creates it.
@@ -51,4 +40,4 @@ Your AI recognises Dilaya and gets to work.
 
 **Several people in the same organization?** Each person connects Dilaya in **their own** AI, with **their own** Dilaya account, once invited into the organization.
 
-**Disconnecting?** In Claude: "Customize" → "Plugins", then remove Dilaya. In ChatGPT: the Plugins page, then remove the Dilaya server. Your software and your information stay safe at Dilaya; you can reconnect whenever you like.
+**Disconnecting?** In Claude: "Customize" → "Plugins", then remove Dilaya. Your software and your information stay safe at Dilaya; you can reconnect whenever you like.

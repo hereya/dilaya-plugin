@@ -14,17 +14,6 @@ Dilaya s'installe comme un **plugin** : rien à copier, rien à configurer.
 
 Sur **téléphone**, le plugin se retrouve au même endroit ; si tu ne le vois pas, fais l'installation une fois depuis un ordinateur : elle vaut pour tous tes appareils.
 
-## Dans ChatGPT
-
-Dilaya s'ajoute comme un **serveur MCP personnalisé** (ChatGPT Plus minimum recommandé). Fais-le depuis le **navigateur** ou l'**application de bureau** : l'application mobile ne permet pas d'ajouter un serveur MCP personnalisé.
-
-1. Ouvre **chatgpt.com/plugins?view=personal&directoryTab=personal** (la page Plugins, onglet **« Personnel »**), clique sur **« + »** puis **« Ajouter un serveur MCP personnalisé »** (« Add custom MCP server » si ton ChatGPT est en anglais).
-2. Nom : **Dilaya**.
-3. Connexion : **« Adresse publique »** (« Public endpoint ») → colle `https://app.dilaya.eu/mcp`.
-4. L'authentification est détectée toute seule : la page d'autorisation dilaya.eu s'ouvre (voir plus bas).
-5. Accepte l'avertissement (**« Je comprends et je souhaite continuer »**, « I understand and want to continue ») puis **« Créer en tant que plugin »** (« Create as a plugin »).
-6. Ouvre une **nouvelle conversation** et dis : « Utilise l'outil guide de Dilaya ».
-
 ## Autoriser l'accès (la page dilaya.eu)
 
 - **Connecte-toi** avec l'adresse e-mail de ton compte Dilaya : tu reçois un **code par e-mail**, pas de mot de passe à retenir. Pas encore de compte ? C'est ce code qui le crée.
@@ -51,4 +40,4 @@ Ton IA reconnaît Dilaya et se met au travail.
 
 **Plusieurs personnes dans la même organisation ?** Chacune branche Dilaya dans **son** IA, avec **son** compte Dilaya, une fois invitée dans l'organisation.
 
-**Débrancher ?** Dans Claude : « Personnaliser » → « Plugins », puis retire Dilaya. Dans ChatGPT : la page Plugins, puis retire le serveur Dilaya. Ton logiciel et tes informations restent en sécurité chez Dilaya ; tu peux rebrancher quand tu veux.
+**Débrancher ?** Dans Claude : « Personnaliser » → « Plugins », puis retire Dilaya. Ton logiciel et tes informations restent en sécurité chez Dilaya ; tu peux rebrancher quand tu veux.

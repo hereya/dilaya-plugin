@@ -7,7 +7,7 @@ Dilaya te laisse **avoir ton propre logiciel, sur mesure** — sans développeur
 - 📇 **Un répertoire ou un catalogue** — contacts, produits, recettes, biens à louer… tout ce qui se range en fiches.
 - 🗂️ **Un logiciel de gestion** — tâches, commandes, rendez-vous, stock, dépenses.
 - 🌐 **Un site** que de vraies personnes utilisent depuis leur navigateur, avec connexion par e-mail.
-- 💬 **Un bot Telegram** pour consulter ou piloter ton logiciel depuis ton téléphone.
+- 💬 **Des alertes Telegram** : ton logiciel te prévient sur ton téléphone quand il se passe quelque chose.
 - 🤖 **De l'automatisation** — un assistant qui fait un travail tout seul à heure fixe (un résumé chaque matin, une veille…).
 - 📊 **Un tableau de bord** vivant pour visualiser tes chiffres.
 

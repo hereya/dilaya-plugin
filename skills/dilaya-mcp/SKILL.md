@@ -54,9 +54,8 @@ verify + list tool names → `grant-mcp-tools` per app → the handler calls `mc
 — no url — connects instantly (server-side token exchange; your authenticated call is the
 consent). No link to hand over, nothing to approve.
 
-> **Interactive use is a SEPARATE connector.** This connector no longer mirrors Pilote's tools
-> (no `pilote_*`, no `pilote-status` — removed 2026-09-04). To drive Pilote from a conversation,
-> install Pilote itself as its own connector: `https://pilote.dilaya.eu/mcp`, same Dilaya account.
+> **Not for interactive use.** This connector no longer mirrors Pilote's tools
+> (no `pilote_*`, no `pilote-status` — removed 2026-09-04).
 > The connection described here is for a DEPLOYED BACKEND — grants, the gateway and `mcp.call`
 > are unchanged, and `add-mcp-connection({ name: "pilote" })` still connects with no browser step.
 

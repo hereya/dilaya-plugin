@@ -7,7 +7,7 @@ Dilaya lets you have **your own software, built around you** — without a devel
 - 📇 **A directory or a catalogue** — contacts, products, recipes, rentals… anything that fits on a record.
 - 🗂️ **Software to run the work** — tasks, orders, appointments, stock, expenses.
 - 🌐 **A website** real people use from their browser, with sign-in by email.
-- 💬 **A Telegram bot** to check on your software, or drive it, from your phone.
+- 💬 **Telegram alerts**: your software tells you on your phone when something happens.
 - 🤖 **Automation** — a helper that does a job on its own at a fixed time (a summary every morning, a watch…).
 - 📊 **A live dashboard** to see your figures at a glance.
 

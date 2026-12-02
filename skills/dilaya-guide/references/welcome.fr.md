@@ -7,7 +7,7 @@ Dilaya te laisse **avoir ton propre logiciel, sur mesure, sans développeur** �
 - 📇 Un **répertoire / catalogue** (contacts, produits, recettes…)
 - 🗂️ Un **logiciel de gestion** (tâches, commandes, rendez-vous, dépenses)
 - 🌐 Un **site** que de vraies personnes utilisent, avec connexion par e-mail
-- 💬 Un **bot Telegram** pour piloter ton logiciel depuis ton téléphone
+- 💬 Des **alertes Telegram** de ton logiciel, sur ton téléphone
 - 🤖 De l'**automatisation** (un résumé chaque matin, une veille…)
 - 📊 Un **tableau de bord** vivant pour visualiser tes chiffres
 
@@ -37,7 +37,7 @@ Tu peux aussi **décrire ton objectif** et je te proposerai la marche à suivre 
   _(demander : the `visualiser` tutorial of the `dilaya-guide` skill)_
 - **Mettre ton espace de travail en ligne (site web)** — Un vrai site que de vraies personnes utilisent, avec connexion par e-mail.  
   _(demander : the `en-ligne` tutorial of the `dilaya-guide` skill)_
-- **Piloter ton espace de travail depuis Telegram** — Consulter et agir sur ton logiciel par messages, depuis ton téléphone.  
+- **Des alertes Telegram sur ton téléphone** — Ton logiciel te prévient sur Telegram quand il se passe quelque chose.  
   _(demander : the `telegram` tutorial of the `dilaya-guide` skill)_
 - **Automatiser des tâches** — Un assistant qui travaille tout seul, à heure fixe ou quand il y a du nouveau.  
   _(demander : the `automatiser` tutorial of the `dilaya-guide` skill)_
@@ -45,8 +45,6 @@ Tu peux aussi **décrire ton objectif** et je te proposerai la marche à suivre 
   _(demander : the `tableau-de-bord` tutorial of the `dilaya-guide` skill)_
 - **Gérer tous tes espaces de travail** — Voir tous tes logiciels au même endroit et agir sur chacun en sécurité.  
   _(demander : the `gerer-apps` tutorial of the `dilaya-guide` skill)_
-- **Le catalogue Dilaya** — Installer un espace de travail prêt à l'emploi en quelques minutes, ou partager le tien.  
-  _(demander : the `catalogue` tutorial of the `dilaya-guide` skill)_
 - **Ton abonnement et ta carte** — Où poser ta carte, changer de carte, lire tes factures, et ce qui se passe à la fin de l'essai.  
   _(demander : the `abonnement` tutorial of the `dilaya-guide` skill)_
 

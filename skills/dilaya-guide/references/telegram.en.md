@@ -1,6 +1,6 @@
-# Drive your workspace from Telegram
+# Telegram alerts on your phone
 
-You can attach a **Telegram bot** to your software: you write to it, it answers — to read your data or trigger actions from your phone.
+You can attach a **Telegram bot** to your software: it alerts you on your phone.
 
 ## What you need
 
@@ -14,12 +14,9 @@ The bot only talks **to the people you allow**. You are the owner; you can add o
 ## What it is good for
 
 - **Getting alerts**: "tell me on Telegram whenever a new order comes in".
-- **Checking**: you write "how many tasks are overdue?" and the bot answers.
-- **Acting**: "mark order 1024 as shipped".
-- **Buttons**: the bot can offer buttons to tap (Yes/No, Confirm…) instead of typing.
 
 ## How to ask
 
-> "In Dilaya, attach a **Telegram bot** to my workspace so I get an alert on every new order and can confirm them with a button."
+> "In Dilaya, attach a **Telegram bot** to my workspace so I get an alert on every new order."
 
 You are guided through creating the bot and pasting the token safely (never in the conversation).
