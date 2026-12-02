@@ -45,8 +45,6 @@ Tu peux aussi **décrire ton objectif** et je te proposerai la marche à suivre 
   _(demander : the `tableau-de-bord` tutorial of the `dilaya-guide` skill)_
 - **Gérer tous tes espaces de travail** — Voir tous tes logiciels au même endroit et agir sur chacun en sécurité.  
   _(demander : the `gerer-apps` tutorial of the `dilaya-guide` skill)_
-- **Le catalogue Dilaya** — Installer un espace de travail prêt à l'emploi en quelques minutes, ou partager le tien.  
-  _(demander : the `catalogue` tutorial of the `dilaya-guide` skill)_
 - **Ton abonnement et ta carte** — Où poser ta carte, changer de carte, lire tes factures, et ce qui se passe à la fin de l'essai.  
   _(demander : the `abonnement` tutorial of the `dilaya-guide` skill)_
 

@@ -29,7 +29,6 @@ Relay the welcome: [fr](references/welcome.fr.md) · [en](references/welcome.en.
 | `automatiser` | Automate tasks — A helper that works on its own, at a fixed time or when something new happens. | Automatiser des tâches | [fr](references/automatiser.fr.md) · [en](references/automatiser.en.md) |
 | `tableau-de-bord` | A live dashboard — A rich, shareable panel fed by your own data. | Un tableau de bord vivant | [fr](references/tableau-de-bord.fr.md) · [en](references/tableau-de-bord.en.md) |
 | `gerer-apps` | Manage all your workspaces — See all your software in one place and act on each one safely. | Gérer tous tes espaces de travail | [fr](references/gerer-apps.fr.md) · [en](references/gerer-apps.en.md) |
-| `catalogue` | The Dilaya catalogue — Install a ready-made workspace in minutes, or share your own. | Le catalogue Dilaya | [fr](references/catalogue.fr.md) · [en](references/catalogue.en.md) |
 | `abonnement` | Your subscription and your card — Where to put your card, change it, read your invoices, and what happens when the trial ends. | Ton abonnement et ta carte | [fr](references/abonnement.fr.md) · [en](references/abonnement.en.md) |
 
 The `abonnement` tutorial answers questions about THEIR OWN Dilaya subscription — only when they ask: inform, never push, never bring it up on your own.

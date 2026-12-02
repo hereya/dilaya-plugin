@@ -1,6 +1,6 @@
 # Piloter ton espace de travail depuis Telegram
 
-Tu peux brancher un **bot Telegram** sur ton logiciel : tu lui écris, il te répond — pour consulter tes données ou déclencher des actions depuis ton téléphone.
+Tu peux brancher un **bot Telegram** sur ton logiciel : il te prévient sur ton téléphone.
 
 ## Ce qu'il te faut
 
@@ -14,12 +14,9 @@ Le bot ne parle **qu'aux personnes que tu autorises**. Tu es le propriétaire ; 
 ## Ce que tu peux en faire
 
 - **Recevoir des alertes** : « préviens-moi sur Telegram à chaque nouvelle commande ».
-- **Consulter** : tu écris « combien de tâches en retard ? » et le bot répond.
-- **Agir** : « marque la commande 1024 comme expédiée ».
-- **Des boutons** : le bot peut proposer des boutons à taper (Oui/Non, Valider…) plutôt que d'écrire.
 
 ## Comment demander
 
-> « Dans Dilaya, branche un **bot Telegram** sur mon espace de travail pour que je reçoive une alerte à chaque nouvelle commande et que je puisse les valider par bouton. »
+> « Dans Dilaya, branche un **bot Telegram** sur mon espace de travail pour que je reçoive une alerte à chaque nouvelle commande. »
 
 Tu es guidé pour créer le bot et coller le jeton en toute sécurité (jamais dans la conversation).

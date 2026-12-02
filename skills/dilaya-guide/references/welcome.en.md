@@ -45,8 +45,6 @@ You can also **describe your goal** and I will map out the steps: the `dilaya-gu
   _(ask for : the `tableau-de-bord` tutorial of the `dilaya-guide` skill)_
 - **Manage all your workspaces** — See all your software in one place and act on each one safely.  
   _(ask for : the `gerer-apps` tutorial of the `dilaya-guide` skill)_
-- **The Dilaya catalogue** — Install a ready-made workspace in minutes, or share your own.  
-  _(ask for : the `catalogue` tutorial of the `dilaya-guide` skill)_
 - **Your subscription and your card** — Where to put your card, change it, read your invoices, and what happens when the trial ends.  
   _(ask for : the `abonnement` tutorial of the `dilaya-guide` skill)_
 

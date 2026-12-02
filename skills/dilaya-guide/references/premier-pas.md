@@ -67,13 +67,12 @@ Si elle en nomme une : **fais-la démarrer** (ne la construis pas entièrement �
 
 Si elle n'en a pas en tête, laisse une porte ouverte : « quand un truc t'agace cette semaine, note-le et reviens me le dire ».
 
-## 5. Ses deux tableaux de bord — à la fin, jamais avant
+## 5. Son tableau de bord — à la fin, jamais avant
 
-Chaque organisation reçoit d'office deux tableaux de bord Cowork : **ses logiciels** (`gestion-apps`) et **le catalogue** d'espaces de travail prêts à l'emploi (`catalogue`). Ils sont déjà déposés côté serveur ; ils prennent vie quand on exécute leur texte d'installation dans Cowork.
+Chaque organisation reçoit d'office un tableau de bord Cowork : **ses logiciels** (`gestion-apps`). Il est déjà déposé côté serveur ; il prend vie quand on exécute son texte d'installation dans Cowork.
 
-Une seule règle : **n'en parle qu'APRÈS que son premier logiciel existe**. Les proposer d'entrée transformerait une fabrication en visite guidée. Le moment venu, propose-le en une phrase (« je te mets en place ton tableau de bord, pour retrouver tes logiciels au même endroit ? ») et, si elle accepte, **fais-le dans la conversation** — ne lui remets pas un texte à coller :
+Une seule règle : **n'en parle qu'APRÈS que son premier logiciel existe**. Le proposer d'entrée transformerait une fabrication en visite guidée. Le moment venu, propose-le en une phrase (« je te mets en place ton tableau de bord, pour retrouver tes logiciels au même endroit ? ») et, si elle accepte, **fais-le dans la conversation** — ne lui remets pas un texte à coller :
 
-- the `dilaya-dashboard-install` skill
 - the `dilaya-dashboard-install` skill
 
 ## À ne pas faire
