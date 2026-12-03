@@ -1,6 +1,6 @@
 ## Internal interface (Dilaya console) — not a website
 
-**What it is.** The screens the person's TEAM uses every day, inside the Dilaya console (the app's « Interface » tab, computer or phone): a list with search, an add / edit form, key figures. **Not** a website: no address, no visitor, no `enable-frontend` / `deploy-backend`. It reads and writes the app's data only through the operations you declare.
+**What it is.** The screens the person's TEAM uses every day, inside the Dilaya console (the app's « Interface » tab): a list with search, an add / edit form, key figures. **Not** a website: no address, no visitor, no `enable-frontend` / `deploy-backend`. It reads and writes the app's data only through the operations you declare.
 
 **When.** By default, when the person says « interface », « écran », « tableau de bord pour l'équipe », « dans la console », « interne », or wants their team to use the app without talking to an AI. A **website** (the frontend recipe: `enable-frontend`) is for « site », « page publique », « pour mes clients », « nom de domaine » — people outside the organization. Unclear: ask ONE question: « pour votre équipe, dans la console, ou un site public ? ». Every app should have an internal interface once its tables exist.
 
@@ -12,7 +12,7 @@ Claude / ChatGPT (files go by link, never in the chat): the read is a 15-min `ur
 
 ### Kit Dilaya — the base of every NEW interface
 
-Start every new interface from this (`sandbox_pull_interface` lays it). **Never write, edit or send `kit/`**: index.html links `kit/1/dilaya.css` + `.js` and `deploy-app-interface` adds them (`kit/1/` gets kit 1.x updates; `kit/1.1.0/` pins). Only the accent changes (`--dy-accent` in app.css).
+Start every new interface from this. **Never write, edit or send `kit/`**: index.html links `kit/1/dilaya.css` + `.js` and `deploy-app-interface` adds them (`kit/1/` gets kit 1.x updates; `kit/1.2.0/` pins). Only the accent changes (`--dy-accent` in app.css).
 ```html
 <!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Stock</title><link rel="stylesheet" href="kit/1/dilaya.css"><link rel="stylesheet" href="app.css"><script type="module" src="app.js"></script></head>
@@ -24,6 +24,7 @@ Start every new interface from this (`sandbox_pull_interface` lays it). **Never 
 - `router({ stock: { title: "Stock", render: async (main, args) => node } })`: one entry per tab (`#stock/12` → `["12"]`); title, tab, loading, errors handled.
 - `await query("products", { q })` → rows as objects; `call("add_move", {…})` writes; errors carry `message`.
 - Blocks: `stat`, `list(rows, r => ({ title, sub, end, onclick }))`, `table(cols, rows)` (cards on a phone), `field`/`form`, `sheet`, `confirm` (never `window.confirm`); classes `dy-card dy-grid dy-stack dy-btn`. Use `h()`, never `innerHTML`.
+- **Filters**: `filters([{ key, label, options: [[v, l]], multiple? }], value, onchange, { pref })` = chips (menu / checkboxes, reset, pref), not full-width selects.
 - On a kit page `sandbox_render_check` (`interface/index.html#<tab>`) checks tabs, title, 44 px targets, overflow. Older kit (`kit_latest`): keep unless asked. No kit: migrate screen by screen within the asked change, no rewrite.
 
 ### 2. Deploy
@@ -54,11 +55,11 @@ With the kit: `query` / `call` / `pref` above. Without it: the protocol is in `d
 
 ### 4. Phone first — fit a 360 px screen
 
-The kit does all of this. Without it: the viewport meta, `*{box-sizing:border-box}`, `html,body{max-width:100%;overflow-x:hidden}`, no fixed widths, `overflow-wrap:anywhere`, one column under 640 px, buttons ≥ 44 px, a wide table → cards, light and dark (`prefers-color-scheme`). **No sideways scrolling, ever.**
+The kit does this. Without it: the viewport meta, `*{box-sizing:border-box}`, `html,body{max-width:100%;overflow-x:hidden}`, no fixed widths, `overflow-wrap:anywhere`, one column under 640 px, buttons ≥ 44 px, a wide table → cards, light + dark. **No sideways scrolling, ever.**
 
 ### 5. Publication — draft, preview, « Publier pour l'équipe »
 
-- A version with **only queries** goes live at once (it can only read).
-- A version with a **write op** is a **draft**: the current version stays live. An owner, admin or Créateur opens the app's « Interface » tab in the console, sees « Ce que cette version peut modifier » (each write op and its SQL), checks « Aperçu », then « Publier pour l'équipe », confirmed with their « clé d'accès » (passkey). Say so in one sentence; never claim it is published.
+- A version with **only queries** goes live at once.
+- A version with a **write op** is a **draft**: the current version stays live. An owner, admin or Créateur opens the app's « Interface » tab, sees « Ce que cette version peut modifier », checks « Aperçu », then « Publier pour l'équipe », confirmed with their « clé d'accès » (passkey). Say so; never claim it is published.
 - One draft at a time: a new deploy replaces it. The 20 newest versions are kept: « Versions » → « Revenir à cette version » rolls back (same passkey).
 - Safety you can promise: the page runs only the declared operations; every write is shown to whoever publishes.
