@@ -10,7 +10,7 @@ Dilaya s'installe comme un **plugin** : rien à copier, rien à configurer.
 
 1. Dans Claude (claude.ai ou l'application), ouvre **« Personnaliser »** puis **« Plugins »**, cherche **Dilaya** et clique sur **« Ajouter »**. Tu peux aussi y aller depuis le bouton « Brancher Dilaya » de ton espace client sur dilaya.eu.
 2. Dans l'onglet **« Connecteurs »** du plugin, clique sur **« Connecter »** à côté de Dilaya : la page d'autorisation dilaya.eu s'ouvre (voir plus bas).
-3. Dans les **réglages** de Claude, tout en bas, **« Domaines autorisés »** : choisis **« Gestionnaires de paquets »** et ajoute `*.dilaya.eu`. Dans une organisation **Claude Team ou Enterprise**, c'est le responsable de l'organisation qui fait cette étape.
+3. Dans les **réglages** de Claude, tout en bas, **« Domaines autorisés »** : choisis **« Gestionnaires de paquets »** et ajoute `files.dilaya.eu` (la seule adresse dont Dilaya a besoin pour tes fichiers). Dans une organisation **Claude Team ou Enterprise**, c'est le responsable de l'organisation qui fait cette étape.
 
 Sur **téléphone**, le plugin se retrouve au même endroit ; si tu ne le vois pas, fais l'installation une fois depuis un ordinateur : elle vaut pour tous tes appareils.
 
